@@ -1,0 +1,53 @@
+<svg width="217" height="46" viewBox="0 0 217 46" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"></stop>
+      <stop offset="50%" stop-color="#1e3a8a"></stop>
+      <stop offset="100%" stop-color="#22c55e"></stop>
+    </linearGradient>
+
+    <!-- Glass Effect -->
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.4)"></stop>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)"></stop>
+    </linearGradient>
+
+    <!-- Glow -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="217" height="46" rx="12" fill="url(#bg)"></rect>
+
+  <!-- Glass Overlay -->
+  <rect width="217" height="23" rx="12" fill="url(#glass)"></rect>
+
+  <!-- Shield -->
+  <g transform="translate(10,6)">
+    <path d="M20 0 L35 6 L35 20 C35 28 20 34 20 34 C20 34 5 28 5 20 L5 6 Z" fill="#0f172a" opacity="0.6"></path>
+
+    <!-- Heart -->
+    <path d="M20 25 C15 20, 12 18, 15 15 C17 13, 20 17, 20 17 C20 17, 23 13, 25 15 C28 18, 25 20, 20 25 Z" fill="#ef4444" filter="url(#glow)"></path>
+
+    <!-- Pulse Line -->
+    <polyline points="8,18 14,18 17,14 20,22 23,16 28,18 32,18" fill="none" stroke="white" stroke-width="2"></polyline>
+  </g>
+
+  <!-- Text -->
+  <text x="55" y="28" font-size="16" fill="white" font-weight="700" font-family="Segoe UI, Arial">
+    VitaPulse
+  </text>
+
+  <text x="150" y="28" font-size="16" fill="#22c55e" font-weight="700" font-family="Segoe UI, Arial">
+    360
+  </text>
+
+</svg>

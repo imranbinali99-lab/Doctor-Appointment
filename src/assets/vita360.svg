@@ -1,0 +1,46 @@
+<svg width="217" height="46" viewBox="0 0 217 46" xmlns="http://www.w3.org/2000/svg" fill="none">
+
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B72E7"></stop>
+      <stop offset="100%" stop-color="#22C55E"></stop>
+    </linearGradient>
+
+    <linearGradient id="textBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B72E7"></stop>
+      <stop offset="100%" stop-color="#38BDF8"></stop>
+    </linearGradient>
+
+    <linearGradient id="textGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22C55E"></stop>
+      <stop offset="100%" stop-color="#4ADE80"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield -->
+  <path d="M23 2 L38 8 V20 C38 30 31 38 23 42 C15 38 8 30 8 20 V8 Z" fill="url(#shieldGrad)"></path>
+
+  <!-- Heart -->
+  <path d="M23 18 
+           C21 15,17 15,17 19 
+           C17 23,23 27,23 27 
+           C23 27,29 23,29 19 
+           C29 15,25 15,23 18Z" fill="#FF3B3B"></path>
+
+  <!-- ECG Line -->
+  <path d="M15 23 H19 L21 20 L23 26 L25 22 H31" stroke="white" stroke-width="1.5" fill="none"></path>
+
+  <!-- Orbit Ring -->
+  <circle cx="23" cy="22" r="20" stroke="#22C55E" stroke-width="1.2" stroke-dasharray="4 3" fill="none"></circle>
+
+  <!-- Text -->
+  <text x="55" y="28" font-size="20" font-family="Poppins, Arial, sans-serif" fill="url(#textBlue)" font-weight="600">
+    VitaPulse
+  </text>
+
+  <text x="150" y="28" font-size="20" font-family="Poppins, Arial, sans-serif" fill="url(#textGreen)" font-weight="600">
+    360
+  </text>
+
+</svg>
